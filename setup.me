@@ -1,0 +1,78 @@
+
+Generate new Key
+php artisan key:generate
+
+php artisan migrate
+
+php artisan optimize:clear;
+php artisan config:clear;
+php artisan cache:clear;
+  = env + config reset
+ = app data reset
+
+
+php artisan serve
+npm run dev
+
+
+php artisan make:model Table
+php artisan make:controller TableController
+php artisan make:migration table_name --create=table
+php artisan migrate
+
+php artisan make:migration add_column_name_to_table_name_table --table=table_name
+php artisan make:migration change_is_available_to_enum_on_menu_items_table
+
+php artisan queue:work
+php artisan car:send-reminders
+
+php artisan wayfinder:generate;
+php artisan optimize:clear;
+php artisan config:clear;
+php artisan cache:clear;
+if ((Get-Item public\storage -Force).LinkType) { (Get-Item public\storage).Delete() };
+New-Item -ItemType Directory -Force -Path public\storage;
+New-Item -ItemType Directory -Force -Path "resources\js\actions\App\Http\Controllers";
+Copy-Item .env.production .env; 
+php artisan wayfinder:generate;
+npm run build; 
+Remove-Item -Recurse -Force public\build; 
+Copy-Item -Recurse build public\build; 
+Remove-Item public\hot -Force -ErrorAction SilentlyContinue;
+Remove-Item deploy.zip -Force -ErrorAction SilentlyContinue; 
+Get-ChildItem -Path . -Exclude ".env.production",".env.backup",".git","node_modules","artisan" | Compress-Archive -DestinationPath deploy.zip; 
+Compress-Archive -Path build -DestinationPath build.zip -Force;
+Copy-Item .env.backup .env;
+php artisan optimize:clear;
+php artisan config:clear;
+php artisan cache:clear;
+
+php artisan storage:link
+
+- for terminal
+php artisan optimize:clear;
+php artisan config:clear;
+php artisan cache:clear;
+
+
+
+upload on this 
+app
+bootstrap
+config
+database
+index.php
+robots.txt
+resources
+routes
+tests
+artisan
+composer.json / composer.lock
+package.json / package-lock.json
+vite.config.ts
+tsconfig.json
+phpunit.xml
+pint.json
+eslint.config.js
+.gitignore
+MANUAL.md / setup.me / documentation files

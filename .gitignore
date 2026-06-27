@@ -1,0 +1,113 @@
+# ============================================
+# Laravel .gitignore
+# ============================================
+
+
+# PHPUnit Testing
+/.phpunit.cache
+.phpunit.result.cache
+## Code coverage reports
+/coverage                  
+## Coverage XML reports
+/clover.xml               
+
+# Server-Side Rendering
+/bootstrap/ssr
+
+# Dependencies (DO NOT COMMIT THESE!)
+/node_modules
+/vendor
+
+# Compiled Assets & Hot Reload
+/build
+/build.zip
+/deploy.zip
+/public/build
+/public/hot
+## Laravel Mix manifest
+/mix-manifest.json         
+
+# Storage & Public Files
+/public/storage
+/storage/*
+!/storage/.gitignore
+!/storage/app/
+!/storage/app/.gitignore
+!/storage/app/private/
+!/storage/app/private/.gitignore
+!/storage/app/public/
+!/storage/app/public/.gitignore
+!/storage/debugbar/
+!/storage/debugbar/.gitignore
+!/storage/framework/
+!/storage/framework/.gitignore
+!/storage/framework/cache/
+!/storage/framework/cache/.gitignore
+!/storage/framework/cache/data/
+!/storage/framework/cache/data/.gitignore
+!/storage/framework/sessions/
+!/storage/framework/sessions/.gitignore
+!/storage/framework/testing/
+!/storage/framework/testing/.gitignore
+!/storage/framework/views/
+!/storage/framework/views/.gitignore
+!/storage/logs/
+!/storage/logs/.gitignore
+
+# Cache & Temporary Files
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/pail
+/storage/logs/*.log        # Application log files (optional)
+
+# Keys & Secrets (CRITICAL - NEVER COMMIT THESE!)
+/storage/*.key
+.env
+.env.backup
+.env.production
+/auth.json
+
+# Cache & Temporary Files
+/storage/pail
+/storage/logs/*.log        # Application log files (optional)
+
+# Laravel Specific Generated Files# Laravel Specific Generated Files
+/resources/js/actions
+/resources/js/routes
+/resources/js/wayfinder
+
+# IDE & Editor Settings (Team-specific configs)
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# Development Environment Tools
+Homestead.json
+Homestead.yaml
+## Docker local overrides
+/docker-compose.override.yml 
+
+# Package Manager Logs & Errors
+npm-debug.log
+yarn-error.log
+
+# OS Specific Files
+.DS_Store
+Thumbs.db 
+*.swp                     
+*.swo                     
+*.bak                     
+*.orig                     
+
+# Database Files (if using SQLite for testing)
+*.sqlite                  
+*.sqlite-journal        
+/database/*.sqlite        
+
+
+
+
+
